@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+config.local.php
+
+# Exclude backup HTML drafts, Excel template, and local image from public repo
+Index_SmartHomework_UI_Improved.html
+Index_updated.html
+Smart_Homework_Alert_M2-2_Database_Template.xlsx
+5993C29D-6017-411A-B37B-23D437519A2C_1_105_c.jpeg
+
